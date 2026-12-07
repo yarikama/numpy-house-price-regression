@@ -173,7 +173,7 @@ def assemble_feature_matrix(X_num, ratio_num_idx, ratio_den_idx, cat_labels=None
         return X
 
     cat_ohe = one_hot_encode(cat_labels)
-    X = np.hstack((X, cat_ohe))
+    X = append_column(X, cat_ohe)
 
     return X
 
