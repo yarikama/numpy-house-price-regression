@@ -92,8 +92,11 @@ def subset_xy(X, y, indices):
     # TODO: Select the rows of X and y at the given indices.
     return X[indices], y[indices]
 
-# Step 13 - ols_fit (not yet solved)
-# TODO: implement
+# Step 13 - ols_fit
+def ols_fit(X, y):
+    # TODO: return the ordinary-least-squares weight vector for a linear model.
+    theta, _, _, _ = np.linalg.lstsq(X, y, rcond=None)
+    return theta
 
 # Step 14 - ols_predict (not yet solved)
 # TODO: implement
