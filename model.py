@@ -54,8 +54,13 @@ def one_hot_encode(labels):
     unique_vals, inv_idx = np.unique(labels, return_inverse=True)
     return np.eye(len(unique_vals), dtype=float)[inv_idx]
 
-# Step 7 - fit_standardizer (not yet solved)
-# TODO: implement
+# Step 7 - fit_standardizer
+def fit_standardizer(X):
+    # TODO: Compute per-column mean and std used to standardize features...
+    mean = np.mean(X, axis=0)
+    std = np.std(X, axis=0)
+    std = np.where(std == 0, 1.0, std)
+    return mean, std
 
 # Step 8 - apply_standardizer (not yet solved)
 # TODO: implement
